@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.11.0
+
+- Content v2.24: five new dossiers, all install-tested on 2026-12-03 along the official install path (`setup_*` fields set from that test): Linkwarden (Files, AGPL-3.0-only), Weasis (Medical, EPL-2.0 OR Apache-2.0), YourPHR (Medical, GPL-3.0-only), Grocy (Home, MIT) and AdGuard Home (Server, GPL-3.0-only); 48 dossiers in 11 categories. SPDX ids were set from each project's LICENSE file; where no "or later" grant was found, `-only` is used.
+- New category Medical with colour `#1f9fd8` (Weasis, YourPHR).
+- Category Smart Home renamed to Home (colour `#ffc531` and Lucide icon `house` unchanged); Frigate, Home Assistant and openHAB moved with it. Earlier entries in this file keep the old name.
+- Icons for Weasis, YourPHR and Grocy (official files, byte-identical; cleared in `assets/ASSETS.md`). Linkwarden and AdGuard Home keep the letter tile: their terms do not allow the logo for this use.
+- Code Fireworks tiles (variant B1, snapshot 2026-12-03, caption "As of Dec 2026") for Linkwarden, Weasis, YourPHR, Grocy and AdGuard Home.
+
 ## 2.10.0
 
 - Content v2.23: seven new dossiers, all install-tested on 2026-11-25 along the official install path (`setup_*` fields set from that test): Kopia (Server, Apache-2.0), Backrest (Server, GPL-3.0-only), Vikunja (Office, AGPL-3.0-or-later), OpenCloud (Files, Apache-2.0), PhotoPrism (Media, AGPL-3.0-only with trademark terms under section 7), Bitwarden clients (Passwords, GPL-3.0-only; commercial modules under the source-available Bitwarden License are noted) and Frigate (Smart Home, MIT); 43 dossiers in 10 categories.

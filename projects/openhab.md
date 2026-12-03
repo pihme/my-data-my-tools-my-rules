@@ -1,7 +1,7 @@
 ---
 name: openHAB
 slug: openhab
-category: Smart Home
+category: Home
 license: EPL-2.0
 open_source: true
 type: Server

@@ -1,7 +1,7 @@
 ---
 name: Frigate
 slug: frigate
-category: Smart Home
+category: Home
 license: MIT
 open_source: true
 type: Server
