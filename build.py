@@ -17,7 +17,7 @@ REPO = "https://github.com/pihme/my-data-my-tools-my-rules"
 SITE = "https://pihme.github.io/my-data-my-tools-my-rules"
 OG_IMAGE = SITE + "/assets/social-preview.png"
 OG_IMAGE_ALT = "My Data, My Tools, My Rules — a directory of open-source projects for digital self-determination"
-VERSION = "2.10.0"  # bump per release; busts browser caches for theme/style.css and theme/site.js
+VERSION = "2.11.0"  # bump per release; busts browser caches for theme/style.css and theme/site.js
 GSC_META = '<meta name="google-site-verification" content="kjHdjMt_2TgNqzExmmSZ4jDHpWZFUX_3mW5EGm2OaaE" />'  # Google Search Console ownership check (home page only)
 SKIP = {"README.md", "TEMPLATE.md"}
 # Category colours, pinned by name (adding a category never shifts the others).
@@ -25,12 +25,13 @@ CAT_COLOR = {
     "AI": "#ff5c39",
     "Files": "#ffc531",
     "Finances": "#c45cff",
+    "Home": "#ffc531",
     "Media": "#2ec4a6",
+    "Medical": "#1f9fd8",
     "Mobile": "#6c7bff",
     "Office": "#e95fb3",
     "Passwords": "#7bd14b",
     "Server": "#ff5c39",
-    "Smart Home": "#ffc531",
     "Utilities": "#2ec4a6",
 }
 E = html.escape
@@ -41,12 +42,12 @@ CAT_ICON = {
     "AI": "sparkles",
     "Files": "folder",
     "Finances": "wallet",
+    "Home": "house",
     "Media": "clapperboard",
     "Mobile": "smartphone",
     "Office": "file-text",
     "Passwords": "key-round",
     "Server": "server",
-    "Smart Home": "house",
     "Utilities": "wrench",
 }
 _CAT_SVG = {}

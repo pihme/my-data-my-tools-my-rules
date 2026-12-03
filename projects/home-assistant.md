@@ -1,7 +1,7 @@
 ---
 name: Home Assistant
 slug: home-assistant
-category: Smart Home
+category: Home
 license: Apache-2.0
 open_source: true
 type: Server
