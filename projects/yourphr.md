@@ -19,6 +19,8 @@ corporate_note: Not affiliated with Fasten Health, Inc. or its commercial Fasten
 icon: assets/icons/yourphr.svg
 icon_credit: YourPHR icon from the GPL-3.0 repository; used to identify the project
 icon_source: https://github.com/jwilleke/yourphr/blob/main/frontend/src/assets/logo/yourphr-icon.svg
+fireworks_image: assets/fireworks/cf-yourphr-b1.webp
+fireworks_date: 2026-12
 sources:
   - https://yourphr.org/
   - https://github.com/jwilleke/yourphr/blob/main/LICENSE.md

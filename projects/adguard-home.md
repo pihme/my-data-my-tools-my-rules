@@ -16,6 +16,8 @@ setup_tested: 2026-12-03
 note: DNS server for your network that blocks ads and trackers for every device using it.
 summary: AdGuard Home is a DNS server that blocks ads and trackers for every device in your network that uses it. It has a web interface with statistics, a query log, block lists and custom filtering rules, and can also serve as DHCP server. It supports encrypted DNS upstreams (DNS-over-HTTPS, DNS-over-TLS, DNSCrypt) and can itself serve DNS-over-HTTPS and DNS-over-TLS. It runs as a single program or as a Docker container.
 corporate_note: Copyright holder and trademark owner is AdGuard Software Ltd., which also sells other AdGuard products; AdGuard Home itself is the free GPL-3.0 code in the repository.
+fireworks_image: assets/fireworks/cf-adguard-home-b1.webp
+fireworks_date: 2026-12
 sources:
   - https://adguard.com/en/adguard-home/overview.html
   - https://github.com/AdguardTeam/AdGuardHome/blob/master/LICENSE.txt

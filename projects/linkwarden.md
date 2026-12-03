@@ -16,6 +16,8 @@ setup_tested: 2026-12-03
 note: Self-hosted bookmark manager that saves a copy of each page and lets you read and annotate it.
 summary: Linkwarden is a self-hosted bookmark manager. You collect links into collections, and it keeps a copy of each page as a screenshot and PDF so the content stays readable if the original disappears. It has a reader view with highlights and notes, full-text search through Meilisearch, and sharing and collaboration with other users. It runs as a Docker Compose stack of the app, PostgreSQL and Meilisearch.
 corporate_note: The project also sells a hosted Cloud subscription, whose subscription fees, per the README, support hosting and development; the self-hosted version is the AGPL-3.0 code in the repository.
+fireworks_image: assets/fireworks/cf-linkwarden-b1.webp
+fireworks_date: 2026-12
 sources:
   - https://linkwarden.app/
   - https://github.com/linkwarden/linkwarden/blob/main/LICENSE.md

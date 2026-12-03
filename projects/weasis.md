@@ -18,6 +18,8 @@ summary: Weasis is a desktop viewer for DICOM medical images. It opens studies f
 icon: assets/icons/weasis.svg
 icon_credit: Weasis icon from the EPL-2.0 OR Apache-2.0 repository; used to identify the project
 icon_source: https://github.com/nroduit/Weasis/blob/master/weasis-distributions/resources/svg/logo/Weasis.svg
+fireworks_image: assets/fireworks/cf-weasis-b1.webp
+fireworks_date: 2026-12
 sources:
   - https://weasis.org/
   - https://github.com/nroduit/Weasis/blob/master/LICENSE

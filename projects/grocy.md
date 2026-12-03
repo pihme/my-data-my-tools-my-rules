@@ -20,6 +20,8 @@ summary: Grocy is a web-based household manager. It tracks what you have in stoc
 icon: assets/icons/grocy.svg
 icon_credit: Grocy icon from the MIT-licensed repository; used to identify the project
 icon_source: https://github.com/grocy/grocy/blob/master/public/img/icon.svg
+fireworks_image: assets/fireworks/cf-grocy-b1.webp
+fireworks_date: 2026-12
 sources:
   - https://grocy.info/
   - https://github.com/grocy/grocy/blob/master/LICENSE.md

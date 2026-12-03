@@ -6,7 +6,7 @@
 - New category Medical with colour `#1f9fd8` (Weasis, YourPHR).
 - Category Smart Home renamed to Home (colour `#ffc531` and Lucide icon `house` unchanged); Frigate, Home Assistant and openHAB moved with it. Earlier entries in this file keep the old name.
 - Icons for Weasis, YourPHR and Grocy (official files, byte-identical; cleared in `assets/ASSETS.md`). Linkwarden and AdGuard Home keep the letter tile: their terms do not allow the logo for this use.
-- Code Fireworks tiles (B1) for the five new dossiers are still open; they have no `fireworks_image` yet.
+- Code Fireworks tiles (variant B1, snapshot 2026-12-03, caption "As of Dec 2026") for Linkwarden, Weasis, YourPHR, Grocy and AdGuard Home.
 
 ## 2.10.0
 
