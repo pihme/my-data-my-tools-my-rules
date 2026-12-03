@@ -44,6 +44,7 @@ CAT_ICON = {
     "Finances": "wallet",
     "Home": "house",
     "Media": "clapperboard",
+    "Medical": "heart-pulse",
     "Mobile": "smartphone",
     "Office": "file-text",
     "Passwords": "key-round",
