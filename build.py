@@ -597,7 +597,7 @@ def shots_html(p):
     return (f'<figure class="shot"><img src="../{E(s)}" alt="Screenshot of {E(p["name"])}"{dims} '
             f'loading="lazy" decoding="async"><figcaption><span class="cr">Screenshot: {media_credit(s)}</span></figcaption></figure>')
 
-CF_URL = "https://x.com/code_fireworks"
+CF_URL = "https://www.youtube.com/@CodeFireworks"
 
 def fireworks_html(p):
     """Optional Code Fireworks tile in the dossier header (top-right, hidden below 1280 px)."""
