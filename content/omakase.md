@@ -22,6 +22,7 @@ The tools I actually run myself, from the catalog and beyond. One line per pick;
 - **[restic](projects/restic.html)**: encrypted, deduplicated backups to a local disk, an SFTP server or S3-compatible storage.
 - **[Uptime Kuma](projects/uptime-kuma.html)**: checks that websites and services are reachable and sends a notification when something goes down.
 - **[Beszel](projects/beszel.html)**: lightweight dashboard for CPU, memory, disk and Docker usage across your servers, with alerts.
+- **[Open WebUI](projects/open-webui.html)**: self-hosted chat interface for local language models or OpenAI-compatible APIs, with chats and settings kept on your own server.
 
 ## Dessert: Mobile
 
